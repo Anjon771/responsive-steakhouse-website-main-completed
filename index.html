@@ -1,78 +1,46 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="description" content="Discover premium cuts, gourmet dishes and a culinary experience designed for true meat lovers.">
-      <meta name="robots" content="index, follow">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS - Insert link for icons ===============-->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Gourmet Steakhouse Restaurant | Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER & NAV ====================-->
-      <header class="header" id="header">
-
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME SECTION ====================-->
-         <section class="home section" id="home">
-            
-         </section>
-
-         <!--==================== ABOUT SECTION ====================-->
-         <section class="about section" id="about">
-            
-         </section>
-
-         <!--==================== MENU SECTION ====================-->
-         <section class="menu section" id="menu">
-            
-         </section>
-
-         <!--==================== EVENTS SECTION ====================-->
-         <section class="events section" id="events">
-            
-         </section>
-
-         <!--==================== INGREDIENTS SECTION ====================-->
-         <section class="ingredients section">
-            
-         </section>
-
-         <!--==================== CONTACT SECTION ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-
-         <!--==================== RESERVATION SECTION ====================-->
-         <section class="reservation section" id="reservation">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      
-
-      <!--=============== SCROLLREVEAL - Insert link for animations ===============-->
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steakhouse | Cooked your way</title>
+<meta name="claude:search" content="A steakhouse website where scrolling cooks a steak from raw to well done, with a menu to order from and a table booking form.">
+<meta name="description" content="A steakhouse website where scrolling cooks a steak from raw to well done, with a menu to order from and a table booking form.">
+<link rel="icon" href="img/main.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/main.webp" alt="" width="38">Steakhouse</a>
+  <nav aria-label="Main"><a href="#cook">How do you like it?</a><a href="#menu">Menu</a><a href="#table">Book a table</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="say"><h1><span><i>Steak,</i></span> <span><i>salt, fire</i></span></h1><p>We only do a few things here, and we've done them many times.</p><a class="btn" href="#table">Book a table</a></div>
+  <div class="pan"><img src="img/pan.webp" alt="A steak browning in butter in an iron pan" width="900" height="882"></div></div>
+  <img class="g g1" src="img/rosemary.webp" alt=""><img class="g g2" src="img/tomato.webp" alt=""><img class="g g3" src="img/onion.webp" alt=""><img class="g g4" src="img/pepper.webp" alt=""></section>
+<section class="cook" id="cook" data-pin><div class="stage"><div class="fire" aria-hidden="true"></div><div class="wrap kw">
+  <div><p class="deg"><strong id="dg">20</strong>°C</p><h2 id="dn">Raw</h2><p id="dt"></p></div>
+  <div class="bed" aria-hidden="true"><div class="meat"><img src="img/raw.webp" alt=""><img class="brown" src="img/raw.webp" alt=""><img class="marks" src="img/marks.webp" alt=""></div>
+  <svg class="cut" viewBox="0 0 320 120"><path d="M14 60Q10 14 60 14h190q56 0 58 44t-54 48H64Q18 108 14 60z" fill="#4a2415"/><path d="M26 60Q24 26 64 26h184q46 0 48 34t-46 36H68Q30 98 26 60z" fill="#9b6a4e"/><path id="core" d="M26 60Q24 26 64 26h184q46 0 48 34t-46 36H68Q30 98 26 60z"/></svg></div>
+</div></div></section>
+<section class="menu" id="menu"><div class="wrap"><h2>Menu</h2><div id="filter" role="group" aria-label="Filter the menu"></div><ul id="list"></ul></div></section>
+<section class="table" id="table"><div class="wrap two"><div class="pics"><img src="img/table.webp" alt="Friends raising glasses at a long table under string lights" width="800" height="800" loading="lazy"></div>
+  <div><h2>Book a table</h2><form id="tf"><label>Day<input id="td" type="date" required></label><label>Time<select id="tt"><option>6:00 pm</option><option>7:00 pm</option><option>8:00 pm</option><option>9:00 pm</option></select></label><label>People<input id="tp" type="number" inputmode="numeric" min="1" max="12" value="2" required></label><button class="btn">Hold my table</button></form><p id="tk" class="tk" role="status"></p></div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>Leave room for cake</h2></div>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your order</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
